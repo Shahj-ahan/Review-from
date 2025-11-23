@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review form</title>
+    <style>
+         h1{
+            text-align: center;
+            
+        }
+       table {
+        margin: 80px auto 0 auto;
+        border-collapse: collapse;
+        th{
+            padding: 8px;
+        }
+       }
+       th {
+         padding: 10px 20px;
+          }
+
+        .from {
+            width: 30%;
+            margin: 0 auto;
+            line-height: 1.8;
+            padding: 20px;
+            border: 2px solid;
+        }
+
+        th {
+            padding: 4px;
+        }
+
+        .btn {
+            margin-top: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Leave Your Review </h1>
+        <hr>
+    <table style=" background-color: rgb(94, 250, 141);">
+        <tr>
+            <th >Step 1: Account</th>
+        <th >Step 2: Personal Details</th>
+        <th style="background-color: rgb(65, 211, 248);">Step 3: Your Review</th>
+        </tr>
+    </table>
+
+    <fieldset class="from">
+        <legend>
+            Account
+        </legend>
+        <label for="">
+            How did you hear about us?
+            <select name="" id="">
+                <option value="">Select your Option</option>
+                <option value="">
+                    Linkedin
+                </option>
+                <option value="">
+                    Tiwtter
+                </option>
+                <option value="">
+                    Facebook
+                </option>
+                <option value="">
+                    Indeed
+                </option>
+            </select>
+        </label>
+        <br>
+        <label>Would you visit again?</label><br>
+
+        <label>
+            <input id="yes" type="radio" name="visit" value="yes">
+            Yes
+        </label>
+
+        <label>
+            <input id="no" type="radio" name="visit" value="no">
+            No
+        </label>
+
+        <label>
+            <input id="maybe" type="radio" name="visit" value="maybe">
+            Maybe
+        </label>
+        <br>
+        <label for="">
+            Comment:
+            <textarea placeholder="Write your comment here..." rows="4" cols="50"></textarea>
+        </label>
+
+        <label for="">
+            Document: <br>
+            <input type="file">
+        </label>
+        <br>
+        <label for="">
+            <input type="checkbox">
+            Sign me up for email updates
+        </label>
+        <br>
+        <div class="btn">
+            <a href="../Pages/Personal-details.html"><img width="120" src="../imgs/back-btn.png" alt=""></a>
+            <a href="./index.html"><img width="120" src="../imgs/submit-btn.png" alt=""></a>
+        </div>
+    </fieldset>
+
+</body>
+
+</html>
